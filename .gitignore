@@ -1,0 +1,12 @@
+# 防止误提交私有/临时文件
+*.db-wal
+*.db-shm
+private_*
+aram_hextech.db
+meta_maps.json
+sync_aram.js
+export_public.js
+update_and_push.*
+*.bat
+.DS_Store
+Thumbs.db

@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-12-25 07:01:29",
+  "matches": 3674,
+  "oldest_date": "2026-01-11",
+  "newest_date": "2026-12-25",
+  "core_players": 9,
+  "total_unique_players": 25069,
+  "queue_id": 2400,
+  "min_duration_sec": 540,
+  "exclude_early_surrender": true,
+  "csv_files": [
+    {
+      "filename": "matches.csv",
+      "rows": 3674,
+      "mb": "0.61"
+    },
+    {
+      "filename": "participants.csv",
+      "rows": 36740,
+      "mb": "14.99"
+    },
+    {
+      "filename": "participant_augments.csv",
+      "rows": 142918,
+      "mb": "17.82"
+    },
+    {
+      "filename": "participant_items.csv",
+      "rows": 239499,
+      "mb": "19.02"
+    },
+    {
+      "filename": "core_pair_stats.csv",
+      "rows": 36,
+      "mb": "0.00"
+    }
+  ],
+  "public_db_mb": 74.82
+}
